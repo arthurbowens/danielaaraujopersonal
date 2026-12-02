@@ -158,6 +158,11 @@ export class App {
       alt: 'Antes e depois de uma aluna da Daniela na academia',
       image: 'images/resultados/aluna-3.jpg',
     },
+    {
+      caption: 'Aluna | Antes e depois',
+      alt: 'Antes e depois de uma aluna: à esquerda em um jardim, à direita na academia com conjunto azul',
+      image: 'images/resultados/aluna-4.jpg',
+    },
   ];
 
   protected readonly plans: Plan[] = [
