@@ -66,7 +66,7 @@
         </a>
         <p class="mt-4 flex items-start gap-2 text-sm text-white/60">
           <app-icon name="map-pin" [size]="18" class="mt-0.5 shrink-0 text-brand" />
-          Atendimento presencial em {{ city }} e consultoria online para todo o Brasil
+          Atendimento presencial e consultoria online para todo o Brasil
         </p>
       </div>
 
@@ -74,11 +74,11 @@
         <div class="relative">
           <div class="absolute -inset-3 rounded-[2rem] border border-brand/40"></div>
           <img
-            src="images/daniela-2.png"
-            alt="Daniela Araújo na academia, de legging listrada"
+            src="images/daniela-3.jpg"
+            alt="Daniela Araújo na academia, de camiseta e short pretos"
             width="432"
             height="565"
-            class="relative aspect-[4/5] w-full rounded-[1.6rem] object-cover object-top"
+            class="relative aspect-[4/5] w-full rounded-[1.6rem] object-cover object-bottom"
             fetchpriority="high"
           />
           <div class="absolute -bottom-5 left-4 flex items-center gap-3 rounded-2xl border border-line bg-ink-2/95 px-4 py-3 shadow-xl backdrop-blur">
@@ -129,7 +129,7 @@
           width="370"
           height="541"
           loading="lazy"
-          class="aspect-[4/5] w-full rounded-[1.6rem] object-cover object-top"
+          class="aspect-[4/5] w-full rounded-[1.6rem] object-cover object-bottom"
         />
       </div>
       <div>
@@ -141,7 +141,7 @@
           <p>Estou sempre me atualizando. Participo de congressos e eventos com grandes nomes do mercado fitness para trazer o que há de mais atual em treino para as minhas alunas.</p>
           <p class="font-semibold text-white">Aqui você não recebe um treino pronto. Você recebe um plano feito para o seu corpo, o seu nível e o seu objetivo.</p>
         </div>
-        <ul class="mt-8 grid grid-cols-2 gap-3">
+        <ul class="mt-8 grid grid-cols-2 gap-3 [&>li:last-child:nth-child(odd)]:col-span-2">
           @for (b of badges; track b.label) {
             <li class="flex items-center gap-3 rounded-2xl border border-line bg-ink-2 p-3.5">
               <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand/15 text-brand"><app-icon [name]="b.icon" /></span>
@@ -358,10 +358,9 @@
       <div class="flex items-center gap-3">
         <p class="font-display text-2xl font-bold uppercase leading-none text-white">Daniela <span class="text-brand">Araújo</span><span class="mt-1.5 block font-sans text-[0.65rem] font-semibold tracking-[0.3em] text-white/60">Personal Trainer</span></p>
       </div>
-      <p class="mt-2 text-white/60">CREF {{ cref }}</p>
-      <p class="mt-1 flex items-start gap-2 text-white/60">
+      <p class="mt-2 flex items-start gap-2 text-white/60">
         <app-icon name="map-pin" [size]="18" class="mt-0.5 shrink-0 text-brand" />
-        Atendimento presencial em {{ city }} e online para todo o Brasil
+        Atendimento presencial e online para todo o Brasil
       </p>
     </div>
     <div class="flex flex-col gap-3">

@@ -12,10 +12,6 @@ import { Icon, IconName } from './icon/icon';
 
 /** ====== PREENCHER ANTES DE PUBLICAR ====== */
 const WHATSAPP_NUMBER = '5534999411829'; // DDI + DDD + número, só dígitos
-const CIDADE = '[cidade]';
-const CREF = '[número]';
-const ANOS = '[x]';
-const ALUNAS = '[X]+';
 /** ========================================= */
 
 interface Step {
@@ -47,8 +43,6 @@ interface Result {
 export class App {
   private readonly platformId = inject(PLATFORM_ID);
 
-  protected readonly city = CIDADE;
-  protected readonly cref = CREF;
   protected readonly instagram = 'danielaaraujo.personal';
   protected readonly instagramUrl = 'https://instagram.com/danielaaraujo.personal';
   protected readonly whatsapp = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -79,9 +73,6 @@ export class App {
   ];
 
   protected readonly badges = [
-    { value: `CREF ${CREF}`, label: 'Profissional registrada', icon: 'shield' as IconName },
-    { value: `${ANOS} anos`, label: 'de experiência', icon: 'award' as IconName },
-    { value: ALUNAS, label: 'alunas atendidas', icon: 'users' as IconName },
     { value: 'Presencial + online', label: 'Onde você estiver', icon: 'map-pin' as IconName },
   ];
 
